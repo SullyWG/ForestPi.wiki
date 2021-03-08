@@ -1,4 +1,4 @@
-# Items and Materials
+# # Items and Materials
 
 It was important for this project to follow multiple characteristics while still staying under the target price of 100 dollars. Maximising battery life to power the raspberry pi, for example had to be weighed in with the wattage of solar panels. High watt solar panels will charge up a battery quicker, while a bigger battery can hold power the Pi for multiple days during a cloudy period of time. These two pieces, the solar panel and battery ended up being the most expensive parts of the project but most important too. A middle point had to be chosen such that the battery could charge quickly while the battery was still large enough to run the Pi for multiple days without sunlight in the winter months.
 ## [Solar Charger/Battery](https://www.amazon.com/gp/product/B07Y83Y7QJ/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) - $38
