@@ -1,1 +1,11 @@
-sdfds
+# Problems
+
+There are several problems with this project that make it unscalable as a potential tool for forest fire detection. Many of these problems are caused by the inherent limits set by the projects goals such as being both cheap but remote. By making the smoke sensor cheaper, it loses its ability to be as reliable in a remote setting, I will try to cover the main problems I realize after finishing the project.
+
+## Wifi
+
+The type of medium used for information transmission by the Raspberry Pi currently is wifi. Wifi allows the ForestPi to be placed remotely, but only to the extent of where wifi is, which is relatively small in a real world scale, but was useful for me because Eduroam on the campus is widely available outdoors. Additionally, wifi is a very energy intensive form of communication which drains the battery. As a result, I had to make a modification in which the Wifi turns on only when a signal is sent by the ForestPi, making communication with the device impossible at any other time. A better form of information transmission would be via radio, which I planned on attempting if I had more time, but ran out of the time to try this method. Radio waves would allow much further communication and could be intensified by a radio wave unit or other Forest Pis around it to bolster the signal. Whether this would be less energy intensive is questionable, but it would surely increase the remote aspect of the project
+
+## Computer
+
+For this project, a Raspberry Pi was used because of my familiarity with the small computer. Despite this, the Raspberry Pi, while designed to be small and cheap, is still too large and expensive for this type of project. The program run on this is hardly power intensive and could be achieved by a much smaller and cheaper piece of electronics like an Arduino Uno. Additionally, the Raspberry Pi has added functionality like and HDMI port, AUX, and USB ports that are power draining and reduce the overall life span of the ForestPi between each charge.
