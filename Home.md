@@ -9,4 +9,9 @@ Knowing that most wildfires are started by humans, this project takes inspiratio
 ![IMG_1876](https://user-images.githubusercontent.com/54372562/113356868-942e0f00-9308-11eb-9383-2aca23da9991.jpg)
 ![IMG_1875aa](https://user-images.githubusercontent.com/54372562/113356875-985a2c80-9308-11eb-9908-d29c8644820d.jpg)
 
-Of course, the idea used to introduce the ForestPi as monitoring backwoods campsites may be counterintuitive, because those most likely going on such hikes are likely to have a higher awareness on the danger of leaving a fire unattended and hence the least likely to start a forest fire. Nevertheless, the added layer of safety by installing a ForestPi is a cheap solution for the unexpected.
+Of course, the idea used to introduce the ForestPi as monitoring backwoods campsites may be counterintuitive, because those most likely going on such hikes are likely to have a higher awareness on the danger of leaving a fire unattended and hence the least likely to start a forest fire. Nevertheless, the added layer of safety by installing a ForestPi is a cheap solution for the unexpected as about 60 percent of forest fires within national and state parks are caused by humans. A potential solution to the overarching problem of forest fires would be to disperse such sensors randomly in regular forests, but this would greatly reduced their effectiveness and increase cost by using more units.
+
+# How it works
+
+![Untitled](https://user-images.githubusercontent.com/54372562/113357943-7c578a80-930a-11eb-899a-3abff5c7a66a.png)
+Seen above is a diagram of how the circuit of the Forest Pi works. First, smoke is picked up by the sensor which is connected to a breadboard. From here, the signal is sent to the Raspberry Pi which sends it out in multiple ways to notify others that smoke has been detected. The Raspberry Pi runs a website, which can be used to check on it's status, along with sends emails and notifications to phones for an instant notification. Power is supplied by the solar panel which stores excess electricity generated in a power bank so that the ForestPi can run even on cloudy days and at night.
