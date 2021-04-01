@@ -1,8 +1,14 @@
 # Instructions
-* [Home][home]
-* [Putting it Together][Materials][Making the Container][Making the Circuit (Pt 1)][Making the Circuit (Pt 2)]
-* [Programming the Forest Pi][Downloading Libraries][Writing the code]
-* [Post project and Testing][Testing ForestPi]
+## Putting it together
+* [Materials]
+* [Making the Container]
+* [Making the Circuit (Pt 1)]
+* [Making the Circuit (Pt 2)]
+## Programming the Forest Pi
+* [Downloading Libraries]
+* [Writing the code]
+## Post project and Testing
+*[Testing ForestPi]
 
 
 [Materials]: https://github.com/SullyWG/ForestPi/wiki/Getting-the-materials
