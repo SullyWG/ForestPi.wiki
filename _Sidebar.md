@@ -9,7 +9,7 @@
 * [Writing the code]
 ## Post project and Testing
 * [Testing ForestPi]
-* [Problems and Upgrades]
+* [Problems]
 
 
 [Materials]: https://github.com/SullyWG/ForestPi/wiki/Getting-the-materials
@@ -19,4 +19,4 @@
 [Downloading Libraries]: https://github.com/SullyWG/ForestPi/wiki/Downloading-Necessary-Libraries
 [Writing the code]: https://github.com/SullyWG/ForestPi/wiki/Install-Code
 [Testing ForestPi]: https://github.com/SullyWG/ForestPi/wiki/Placing-the-ForestPi
-[Problems and Upgrades]:https://github.com/SullyWG/ForestPi/wiki/Problems
+[Problems]:https://github.com/SullyWG/ForestPi/wiki/Problems
