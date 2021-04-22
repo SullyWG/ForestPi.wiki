@@ -2,8 +2,6 @@
 
 The Forest Pi was placed in a park near campus to simulate the actual environment that it would run in if it were to be used in a forest. Personally, I placed mine high in a tree where I knew nobody would take it because this was a public area. Additionally, it was placed near a river which gave the benefit that light would be reflected off the water and onto the solar panels, increasing the electricity produced by the panels. I then left the sensor up there for two weeks and would come check in on it if it said a fire had occurred (which was possible in the location as some campfire rings were nearby). If no fires were detected, I would burn a candle/match nearby for several minutes to see if it picked up on the smoke.
 
--- Add picture of it in tree after two peeks
-
 # After two week Update
 
--- Fill after two weeks with what happened 
+During the two weeks of testing, a mixture of weather was observed from sunny days and cloudy days. In the end, it was able to run for 8 days before it ran out of battery. From there, it turned on and off intermittently as it would gain charge and then lose it during long times of darkness such as at night. I found it surprising that it was able to run so well this early in the year, although it didn't work perfectly. The only real solution to this battery problem is to get a large solar cell to charge the battery quicker, which comes at the cost of a more expensive solar cell. Still, I'm satisfied with the result as I predict the run time would become much longer in the summer when the amount of light reaching the device would be longer and hope to test it again then. Additionally, no fires were detected while it was placed in the woods, but I was able to test it using a lighter to confirm that it did in fact still work.
